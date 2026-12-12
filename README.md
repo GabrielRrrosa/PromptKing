@@ -15,11 +15,11 @@ A página foi desenvolvida com foco em:
 
 ---
 
-## ✨ Preview
-
 ![Preview do Prompt King](banner.jpg)
 
 ---
+
+## [Clique aqui para acessar a página] (https://gabrielrrrosa.github.io/PromptKing/)
 
 ## 🚀 Sobre o projeto
 
