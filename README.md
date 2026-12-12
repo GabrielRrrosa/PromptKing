@@ -19,7 +19,7 @@ A página foi desenvolvida com foco em:
 
 ---
 
-## [Clique aqui para acessar a página] (https://gabrielrrrosa.github.io/PromptKing/)
+## [Clique aqui para acessar a página](https://gabrielrrrosa.github.io/PromptKing/)
 
 ## 🚀 Sobre o projeto
 
