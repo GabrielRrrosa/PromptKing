@@ -965,6 +965,199 @@
         animation-duration: 0.01ms !important;
       }
     }
+    /* Seção: o que é um prompt */
+
+.prompt-explanation {
+  padding: 88px 0;
+  background: var(--white);
+}
+
+.prompt-explanation-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.prompt-explanation-content h2 {
+  max-width: 600px;
+  margin-bottom: 20px;
+  font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+  line-height: 1.06;
+  letter-spacing: -0.065em;
+}
+
+.prompt-explanation-content > p {
+  max-width: 570px;
+  margin-bottom: 14px;
+  color: var(--gray);
+  font-size: 1rem;
+}
+
+.prompt-explanation-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  max-width: 570px;
+  margin-top: 24px;
+  padding: 18px 20px;
+  border-left: 3px solid var(--orange);
+  border-radius: 0 14px 14px 0;
+  background: var(--cream);
+}
+
+.prompt-explanation-note-icon {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  place-items: center;
+  color: var(--charcoal);
+  background: var(--yellow);
+  border-radius: 50%;
+  font-size: 0.78rem;
+}
+
+.prompt-explanation-note p {
+  margin: 0;
+  color: var(--gray);
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.prompt-anatomy-card {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  background: var(--terminal);
+  box-shadow: 0 25px 70px rgba(26, 26, 26, 0.16);
+}
+
+.prompt-anatomy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 19px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.prompt-anatomy-title {
+  color: #fff4e9;
+  font-family: "DM Mono", monospace;
+  font-size: 0.76rem;
+}
+
+.prompt-anatomy-status {
+  color: var(--yellow);
+  font-family: "DM Mono", monospace;
+  font-size: 0.65rem;
+}
+
+.prompt-anatomy-content {
+  display: grid;
+  gap: 0;
+  padding: 12px 24px 22px;
+}
+
+.prompt-anatomy-line {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.prompt-anatomy-line:last-child {
+  border-bottom: 0;
+}
+
+.prompt-anatomy-number {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  color: var(--charcoal);
+  background: var(--yellow);
+  border-radius: 9px;
+  font-family: "DM Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.prompt-anatomy-line strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #fff4e9;
+  font-size: 0.92rem;
+}
+
+.prompt-anatomy-line span:not(.prompt-anatomy-number) {
+  display: block;
+  color: var(--terminal-muted);
+  font-family: "DM Mono", monospace;
+  font-size: 0.69rem;
+  line-height: 1.5;
+}
+
+.prompt-anatomy-example {
+  margin: 0 24px 24px;
+  padding: 19px;
+  border: 1px solid rgba(232, 141, 52, 0.28);
+  border-radius: 13px;
+  background: rgba(232, 141, 52, 0.09);
+}
+
+.prompt-anatomy-example-label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--yellow);
+  font-family: "DM Mono", monospace;
+  font-size: 0.67rem;
+  text-transform: uppercase;
+}
+
+.prompt-anatomy-example p {
+  margin: 0;
+  color: #f9e9d9;
+  font-family: "DM Mono", monospace;
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .prompt-explanation-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .prompt-explanation-content h2 {
+    max-width: 650px;
+  }
+}
+
+@media (max-width: 700px) {
+  .prompt-explanation {
+    padding: 64px 0;
+  }
+
+  .prompt-anatomy-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .prompt-anatomy-content {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .prompt-anatomy-example {
+    margin-right: 18px;
+    margin-left: 18px;
+  }
+}
   </style>
 </head>
 
@@ -1064,7 +1257,93 @@
         </div>
       </div>
     </section>
+    <section class="prompt-explanation" id="o-que-e-um-prompt">
+  <div class="container">
+    <div class="prompt-explanation-grid">
+      <div class="prompt-explanation-content" data-aos="fade-right">
+        <div class="eyebrow">Entenda o conceito</div>
 
+        <h2>Mas afinal, o que é um prompt?</h2>
+
+        <p>
+          Um prompt é uma instrução, pergunta ou conjunto de informações que
+          você fornece para uma inteligência artificial orientar a resposta que
+          deseja receber.
+        </p>
+
+        <p>
+          Quanto mais claro, específico e contextualizado for o seu prompt,
+          maiores são as chances de a IA compreender sua intenção e entregar um
+          resultado realmente útil.
+        </p>
+
+        <div class="prompt-explanation-note">
+          <span class="prompt-explanation-note-icon">✦</span>
+
+          <p>
+            Pense no prompt como um briefing: ele explica à IA o que fazer,
+            como fazer e qual resultado você espera.
+          </p>
+        </div>
+      </div>
+
+      <div class="prompt-anatomy-card" data-aos="fade-left">
+        <div class="prompt-anatomy-header">
+          <span class="prompt-anatomy-title">anatomia_de_um_prompt</span>
+          <span class="prompt-anatomy-status">estrutura ideal</span>
+        </div>
+
+        <div class="prompt-anatomy-content">
+          <div class="prompt-anatomy-line">
+            <span class="prompt-anatomy-number">01</span>
+
+            <div>
+              <strong>Contexto</strong>
+              <span>Apresente a situação ou o cenário.</span>
+            </div>
+          </div>
+
+          <div class="prompt-anatomy-line">
+            <span class="prompt-anatomy-number">02</span>
+
+            <div>
+              <strong>Objetivo</strong>
+              <span>Explique o que você deseja alcançar.</span>
+            </div>
+          </div>
+
+          <div class="prompt-anatomy-line">
+            <span class="prompt-anatomy-number">03</span>
+
+            <div>
+              <strong>Instruções</strong>
+              <span>Diga à IA exatamente o que ela deve fazer.</span>
+            </div>
+          </div>
+
+          <div class="prompt-anatomy-line">
+            <span class="prompt-anatomy-number">04</span>
+
+            <div>
+              <strong>Formato</strong>
+              <span>Defina como a resposta deve ser apresentada.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="prompt-anatomy-example">
+          <span class="prompt-anatomy-example-label">exemplo</span>
+
+          <p>
+            “Você é um especialista em marketing. Crie uma sequência de
+            e-mails para divulgar um curso online, usando um tom profissional e
+            persuasivo.”
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
     <section class="section benefits" id="beneficios">
       <div class="container">
         <div class="section-heading" data-aos="fade-up">
